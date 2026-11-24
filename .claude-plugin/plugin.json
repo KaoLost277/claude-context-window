@@ -1,0 +1,1 @@
+{ "name": "context-window", "version": "0.1.0", "description": "Shows context window usage above the prompt", "types": "./types/index.d.ts" }
