@@ -1,0 +1,6 @@
+{
+  "name": "context-health",
+  "version": "0.2.0",
+  "description": "Warns when signs suggest Claude's answers may be degrading because of what is in the context or the project folder. Warn-only.",
+  "author": { "name": "KaoLost277" }
+}

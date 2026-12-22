@@ -28,6 +28,18 @@ Answer `y` to add the marketplace, then choose a scope. From a shell:
 claude plugin install context-window --marketplace KaoLost277/claude-context-window
 ```
 
+## Also in this repository
+
+[context-health](plugins/context-health/README.md) shows and warns about signs that answers may be degrading, such as repeated failures, compaction or confusing project files:
+
+```
+health 25/100 normal · ctx 72% · compact 1
+```
+
+```
+/plugin install context-health --marketplace KaoLost277/claude-context-window
+```
+
 ## Develop
 
 ```

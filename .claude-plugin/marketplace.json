@@ -1,1 +1,8 @@
-{ "name": "local-mods", "owner": { "name": "local" }, "plugins": [{ "name": "context-window", "source": "./" }] }
+{
+  "name": "local-mods",
+  "owner": { "name": "local" },
+  "plugins": [
+    { "name": "context-window", "source": "./" },
+    { "name": "context-health", "source": "./plugins/context-health" }
+  ]
+}
